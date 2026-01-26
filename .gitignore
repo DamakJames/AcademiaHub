@@ -1,6 +1,42 @@
-node_modules
-dist
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Testing
+/coverage
+
+# Vite
+/dist
+/client/dist
+
+# Next.js
+/.next/
+/out/
+
+# Production
+/build
+
+# Miscellaneous
 .DS_Store
-server/public
-vite.config.ts.*
-*.tar.gz
+*.pem
+*.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# IDX
+/.idx
+
+# Project specific
+/data base url/
+/others/
