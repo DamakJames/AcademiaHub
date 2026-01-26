@@ -1,0 +1,351 @@
+Perfect 👍🏽 — this is exactly the right time to get **clear MVP copy** so Replit AI can scaffold cleanly without confusion.
+
+Below is **ready-to-use MVP COPY** you can paste straight into Replit / prototype.
+It’s written **clean, academic, neutral**, and matches everything we agreed.
+
+I’ll structure it by **pages + components**.
+
+---
+
+# 🟦 MVP WEBSITE COPY (READ-ONLY STUDY PLATFORM)
+
+---
+
+## 1️⃣ LANDING PAGE (PUBLIC)
+
+### Hero Section
+
+**Headline:**
+
+> Study Smarter. Access Verified Academic Resources in One Place.
+
+**Sub-headline:**
+
+> Past questions, GST materials, practice tests, GPA tools, and trusted housing agents — all in one secure platform.
+
+**Primary CTA:**
+
+> Get Started
+> **Secondary CTA:**
+> Browse Resources
+
+---
+
+### How It Works
+
+**Step 1 – Browse Freely**
+Explore available academic resources and tools without signing up.
+
+**Step 2 – Create an Account**
+Sign up to access reading, tests, and study tools.
+
+**Step 3 – Subscribe & Study**
+Unlock full access to premium study materials and practice tests.
+
+---
+
+### Key Features
+
+* Read-only access to verified academic resources
+* Organized by school, department, course, and level
+* Secure reader to protect content integrity
+* Practice tests and GPA calculator
+* Housing listings and trusted agents
+
+---
+
+### Trust Note
+
+> To protect academic materials and their creators, all resources are available for online reading only.
+
+---
+
+## 2️⃣ AUTH PAGES
+
+### Sign Up
+
+**Title:**
+
+> Create Your Account
+
+**Subtitle:**
+
+> Sign up to access academic resources, tests, and study tools.
+
+**Fields:**
+
+* Full Name
+* Email Address
+* Password
+
+**CTA:**
+
+> Create Account
+
+**Footer Text:**
+
+> Already have an account? Log in
+
+---
+
+### Login
+
+**Title:**
+
+> Welcome Back
+
+**Subtitle:**
+
+> Log in to continue studying.
+
+**CTA:**
+
+> Log In
+
+---
+
+## 3️⃣ DASHBOARD (ALL USERS)
+
+### Welcome Card
+
+**Free User:**
+
+> Welcome 👋
+> You’re currently on **Free Access**.
+> Upgrade your plan to unlock full study materials and tests.
+
+**Basic User:**
+
+> Your **Basic Plan** is active.
+> Enjoy access to reading and practice tests.
+
+**Premium User:**
+
+> 🎓 Premium Access Active
+> You have full access to all study materials and tests.
+
+---
+
+## 4️⃣ STUDY RESOURCES PAGE
+
+### Page Title
+
+> Study Resources
+
+### Filter Labels
+
+* School
+* Faculty
+* Department
+* Course
+* Level
+* Resource Type
+
+---
+
+### Resource Card (Locked)
+
+> **CSC 201 – Past Questions (2018–2023)**
+> Department: Computer Science
+> Level: 200
+>
+> 🔒 Available on **Basic Plan**
+
+**CTA:**
+
+> Subscribe to Access
+
+---
+
+### Resource Card (Unlocked)
+
+> **GST 101 – Use of English**
+> Semester: First
+>
+> ✅ Read Online
+
+**CTA:**
+
+> Read Now
+
+---
+
+## 5️⃣ RESOURCE READER (READ-ONLY)
+
+### Reader Header
+
+> CSC 201 – Past Questions
+
+**Notice Banner:**
+
+> This material is protected and available for online reading only.
+
+---
+
+### Reader Footer
+
+* Page navigation
+* Zoom in / out
+* Bookmark page
+* Continue reading
+
+---
+
+### Watermark Notice (Subtle)
+
+> Accessed by: {{User Name}} | {{Email}}
+
+---
+
+## 6️⃣ TEST / CBT PAGE
+
+### Page Title
+
+> Practice Tests
+
+### Test Card
+
+> **GST 102 Practice Test**
+> Duration: 30 minutes
+> Questions: 40
+
+**CTA (Locked):**
+
+> Subscribe to Attempt
+
+**CTA (Unlocked):**
+
+> Start Test
+
+---
+
+### Test Instruction Modal
+
+> You are about to begin a timed test.
+> Switching tabs may affect your session.
+
+**CTA:**
+
+> Start Test
+
+---
+
+## 7️⃣ GPA ACCUMULATOR
+
+### Page Title
+
+> GPA Calculator
+
+**Helper Text:**
+
+> Calculate and track your GPA by entering your course details.
+
+**Fields:**
+
+* Course Title
+* Credit Unit
+* Grade
+
+**CTA:**
+
+> Calculate GPA
+
+---
+
+## 8️⃣ HOUSING & AGENTS
+
+### Housing Page
+
+> Available Houses Near You
+
+**House Card:**
+
+> Location:
+> Price:
+> Agent: Verified
+
+**CTA:**
+
+> Contact Agent
+
+---
+
+### Agent Directory
+
+> Trusted Housing Agents
+
+**Agent Card:**
+
+> Name
+> Area of Coverage
+
+**CTA:**
+
+> WhatsApp | Facebook
+
+---
+
+## 9️⃣ SUBSCRIPTION PAGE
+
+### Title
+
+> Choose Your Study Plan
+
+---
+
+### Basic Plan
+
+> **Basic Plan**
+> Access past questions and selected study materials.
+>
+> ✔ Read-only access
+> ✔ Practice tests (limited)
+> ✔ GPA tools
+
+**CTA:**
+
+> Subscribe to Basic
+
+---
+
+### Premium Plan
+
+> **Premium Plan**
+> Full access to all study materials and practice tests.
+>
+> ✔ Unlimited reading
+> ✔ Unlimited tests
+> ✔ Bookmarks & progress tracking
+
+**CTA:**
+
+> Subscribe to Premium
+
+---
+
+## 🔟 GLOBAL FOOTER COPY
+
+> © {{Year}}. All rights reserved.
+> Academic resources are protected and provided for educational purposes only.
+
+---
+
+## 🔥 WHAT YOU CAN DO NEXT IN REPLIT
+
+1. Paste this copy into Replit AI
+2. Ask it to:
+
+   * Scaffold pages
+   * Add protected routes
+   * Create plan-based access logic
+3. Start with **Landing → Auth → Dashboard → Reader**
+
+---
+
+If you want, next I can:
+
+* Rewrite this copy for **mobile-first**
+* Turn it into **JSON / CMS-ready content**
+* Or give you **exact prompts for Replit AI**
+
+Just tell me the next move 🚀
