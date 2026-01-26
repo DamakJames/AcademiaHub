@@ -1,15 +1,3 @@
-Perfect 👍🏽 — this is exactly the right time to get **clear MVP copy** so Replit AI can scaffold cleanly without confusion.
-
-Below is **ready-to-use MVP COPY** you can paste straight into Replit / prototype.
-It’s written **clean, academic, neutral**, and matches everything we agreed.
-
-I’ll structure it by **pages + components**.
-
----
-
-# 🟦 MVP WEBSITE COPY (READ-ONLY STUDY PLATFORM)
-
----
 
 ## 1️⃣ LANDING PAGE (PUBLIC)
 
@@ -327,25 +315,3 @@ Unlock full access to premium study materials and practice tests.
 
 > © {{Year}}. All rights reserved.
 > Academic resources are protected and provided for educational purposes only.
-
----
-
-## 🔥 WHAT YOU CAN DO NEXT IN REPLIT
-
-1. Paste this copy into Replit AI
-2. Ask it to:
-
-   * Scaffold pages
-   * Add protected routes
-   * Create plan-based access logic
-3. Start with **Landing → Auth → Dashboard → Reader**
-
----
-
-If you want, next I can:
-
-* Rewrite this copy for **mobile-first**
-* Turn it into **JSON / CMS-ready content**
-* Or give you **exact prompts for Replit AI**
-
-Just tell me the next move 🚀
